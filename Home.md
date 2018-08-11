@@ -1,1 +1,2 @@
-CheckList, app para gerenciar tarefas do trabalho de POO                                                                     
+**CheckList**                        
+app para gerenciar tarefas do trabalho de POO                                                                     
